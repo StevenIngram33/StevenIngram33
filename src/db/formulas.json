@@ -1,0 +1,1438 @@
+{
+  "categories": [
+    "algebra",
+    "geometry",
+    "trigonometry",
+    "calculus",
+    "statistics",
+    "probability",
+    "linear-algebra",
+    "number-theory",
+    "combinatorics",
+    "physics-math",
+    "financial-math",
+    "constants"
+  ],
+  "formulas": [
+    {
+      "id": "quad-formula",
+      "name": "Quadratic Formula",
+      "category": "algebra",
+      "tags": ["quadratic", "roots", "polynomial", "equation", "second-degree"],
+      "formula": "x = (-b ± √(b² - 4ac)) / (2a)",
+      "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+      "description": "Finds the roots of a quadratic equation ax² + bx + c = 0",
+      "variables": {
+        "a": "coefficient of x²",
+        "b": "coefficient of x",
+        "c": "constant term"
+      },
+      "examples": [
+        { "input": { "a": 1, "b": -5, "c": 6 }, "output": [3, 2] },
+        { "input": { "a": 1, "b": -2, "c": 1 }, "output": [1, 1] },
+        { "input": { "a": 2, "b": 4, "c": -6 }, "output": [1, -3] }
+      ],
+      "solvable": true,
+      "solverFn": "quadratic"
+    },
+    {
+      "id": "discriminant",
+      "name": "Discriminant",
+      "category": "algebra",
+      "tags": ["quadratic", "discriminant", "roots", "nature"],
+      "formula": "D = b² - 4ac",
+      "latex": "D = b^2 - 4ac",
+      "description": "Determines the nature of roots of a quadratic equation. D > 0: two real roots, D = 0: one repeated root, D < 0: two complex roots.",
+      "variables": {
+        "a": "coefficient of x²",
+        "b": "coefficient of x",
+        "c": "constant term"
+      },
+      "examples": [
+        { "input": { "a": 1, "b": -5, "c": 6 }, "output": 1 },
+        { "input": { "a": 1, "b": -2, "c": 1 }, "output": 0 }
+      ],
+      "solvable": true,
+      "solverFn": "discriminant"
+    },
+    {
+      "id": "binomial-theorem",
+      "name": "Binomial Theorem",
+      "category": "algebra",
+      "tags": ["binomial", "expansion", "power", "polynomial"],
+      "formula": "(a + b)ⁿ = Σ(k=0 to n) C(n,k) · aⁿ⁻ᵏ · bᵏ",
+      "latex": "(a+b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k",
+      "description": "Expands a binomial raised to a positive integer power.",
+      "variables": {
+        "a": "first term",
+        "b": "second term",
+        "n": "exponent (non-negative integer)"
+      },
+      "examples": [
+        { "input": { "a": 1, "b": 1, "n": 3 }, "output": 8 }
+      ],
+      "solvable": true,
+      "solverFn": "binomialExpansion"
+    },
+    {
+      "id": "difference-of-squares",
+      "name": "Difference of Squares",
+      "category": "algebra",
+      "tags": ["factoring", "squares", "identity"],
+      "formula": "a² - b² = (a + b)(a - b)",
+      "latex": "a^2 - b^2 = (a+b)(a-b)",
+      "description": "Factors a difference of two squares into a product of sum and difference.",
+      "variables": {
+        "a": "first value",
+        "b": "second value"
+      },
+      "examples": [
+        { "input": { "a": 5, "b": 3 }, "output": 16 }
+      ],
+      "solvable": true,
+      "solverFn": "differenceOfSquares"
+    },
+    {
+      "id": "sum-of-cubes",
+      "name": "Sum of Cubes",
+      "category": "algebra",
+      "tags": ["factoring", "cubes", "identity"],
+      "formula": "a³ + b³ = (a + b)(a² - ab + b²)",
+      "latex": "a^3 + b^3 = (a+b)(a^2 - ab + b^2)",
+      "description": "Factors the sum of two cubes.",
+      "variables": {
+        "a": "first value",
+        "b": "second value"
+      },
+      "examples": [
+        { "input": { "a": 2, "b": 3 }, "output": 35 }
+      ],
+      "solvable": true,
+      "solverFn": "sumOfCubes"
+    },
+    {
+      "id": "difference-of-cubes",
+      "name": "Difference of Cubes",
+      "category": "algebra",
+      "tags": ["factoring", "cubes", "identity"],
+      "formula": "a³ - b³ = (a - b)(a² + ab + b²)",
+      "latex": "a^3 - b^3 = (a-b)(a^2 + ab + b^2)",
+      "description": "Factors the difference of two cubes.",
+      "variables": {
+        "a": "first value",
+        "b": "second value"
+      },
+      "examples": [
+        { "input": { "a": 3, "b": 2 }, "output": 19 }
+      ],
+      "solvable": true,
+      "solverFn": "differenceOfCubes"
+    },
+    {
+      "id": "arithmetic-sequence-nth",
+      "name": "Arithmetic Sequence (nth term)",
+      "category": "algebra",
+      "tags": ["sequence", "arithmetic", "nth-term", "progression"],
+      "formula": "aₙ = a₁ + (n - 1)d",
+      "latex": "a_n = a_1 + (n-1)d",
+      "description": "Finds the nth term of an arithmetic sequence.",
+      "variables": {
+        "a1": "first term",
+        "d": "common difference",
+        "n": "term number"
+      },
+      "examples": [
+        { "input": { "a1": 2, "d": 3, "n": 5 }, "output": 14 }
+      ],
+      "solvable": true,
+      "solverFn": "arithmeticNth"
+    },
+    {
+      "id": "arithmetic-series-sum",
+      "name": "Arithmetic Series Sum",
+      "category": "algebra",
+      "tags": ["series", "arithmetic", "sum", "progression"],
+      "formula": "S = n/2 · (a₁ + aₙ)  or  S = n/2 · (2a₁ + (n-1)d)",
+      "latex": "S_n = \\frac{n}{2}(a_1 + a_n) = \\frac{n}{2}(2a_1 + (n-1)d)",
+      "description": "Computes the sum of the first n terms of an arithmetic series.",
+      "variables": {
+        "a1": "first term",
+        "d": "common difference",
+        "n": "number of terms"
+      },
+      "examples": [
+        { "input": { "a1": 1, "d": 1, "n": 100 }, "output": 5050 }
+      ],
+      "solvable": true,
+      "solverFn": "arithmeticSum"
+    },
+    {
+      "id": "geometric-sequence-nth",
+      "name": "Geometric Sequence (nth term)",
+      "category": "algebra",
+      "tags": ["sequence", "geometric", "nth-term", "progression"],
+      "formula": "aₙ = a₁ · rⁿ⁻¹",
+      "latex": "a_n = a_1 \\cdot r^{n-1}",
+      "description": "Finds the nth term of a geometric sequence.",
+      "variables": {
+        "a1": "first term",
+        "r": "common ratio",
+        "n": "term number"
+      },
+      "examples": [
+        { "input": { "a1": 3, "r": 2, "n": 5 }, "output": 48 }
+      ],
+      "solvable": true,
+      "solverFn": "geometricNth"
+    },
+    {
+      "id": "geometric-series-sum",
+      "name": "Geometric Series Sum (finite)",
+      "category": "algebra",
+      "tags": ["series", "geometric", "sum", "finite"],
+      "formula": "S = a₁ · (1 - rⁿ) / (1 - r),  r ≠ 1",
+      "latex": "S_n = a_1 \\cdot \\frac{1 - r^n}{1 - r}, \\quad r \\neq 1",
+      "description": "Computes the sum of the first n terms of a geometric series.",
+      "variables": {
+        "a1": "first term",
+        "r": "common ratio (r ≠ 1)",
+        "n": "number of terms"
+      },
+      "examples": [
+        { "input": { "a1": 1, "r": 2, "n": 5 }, "output": 31 }
+      ],
+      "solvable": true,
+      "solverFn": "geometricSum"
+    },
+    {
+      "id": "geometric-series-infinite",
+      "name": "Infinite Geometric Series",
+      "category": "algebra",
+      "tags": ["series", "geometric", "sum", "infinite", "convergent"],
+      "formula": "S = a₁ / (1 - r),  |r| < 1",
+      "latex": "S = \\frac{a_1}{1 - r}, \\quad |r| < 1",
+      "description": "Sum of an infinite geometric series (converges only when |r| < 1).",
+      "variables": {
+        "a1": "first term",
+        "r": "common ratio (|r| < 1)"
+      },
+      "examples": [
+        { "input": { "a1": 1, "r": 0.5 }, "output": 2 }
+      ],
+      "solvable": true,
+      "solverFn": "geometricInfiniteSum"
+    },
+    {
+      "id": "logarithm-change-of-base",
+      "name": "Logarithm Change of Base",
+      "category": "algebra",
+      "tags": ["logarithm", "log", "base", "change"],
+      "formula": "log_b(a) = ln(a) / ln(b)",
+      "latex": "\\log_b a = \\frac{\\ln a}{\\ln b}",
+      "description": "Converts a logarithm from one base to another.",
+      "variables": {
+        "a": "argument",
+        "b": "base"
+      },
+      "examples": [
+        { "input": { "a": 8, "b": 2 }, "output": 3 }
+      ],
+      "solvable": true,
+      "solverFn": "logChangeOfBase"
+    },
+    {
+      "id": "exponent-rules",
+      "name": "Exponent Rules",
+      "category": "algebra",
+      "tags": ["exponent", "power", "rules", "laws"],
+      "formula": "aᵐ · aⁿ = aᵐ⁺ⁿ  |  aᵐ / aⁿ = aᵐ⁻ⁿ  |  (aᵐ)ⁿ = aᵐⁿ  |  a⁰ = 1  |  a⁻ⁿ = 1/aⁿ",
+      "latex": "a^m \\cdot a^n = a^{m+n}, \\quad \\frac{a^m}{a^n} = a^{m-n}, \\quad (a^m)^n = a^{mn}",
+      "description": "Fundamental rules for working with exponents.",
+      "variables": {
+        "a": "base",
+        "m": "first exponent",
+        "n": "second exponent"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "absolute-value",
+      "name": "Absolute Value Properties",
+      "category": "algebra",
+      "tags": ["absolute", "value", "magnitude", "modulus"],
+      "formula": "|a| = a if a ≥ 0, -a if a < 0  |  |ab| = |a||b|  |  |a/b| = |a|/|b|",
+      "latex": "|a| = \\begin{cases} a & a \\geq 0 \\\\ -a & a < 0 \\end{cases}",
+      "description": "Properties and definition of absolute value.",
+      "variables": {
+        "a": "input value"
+      },
+      "examples": [
+        { "input": { "a": -7 }, "output": 7 }
+      ],
+      "solvable": true,
+      "solverFn": "absoluteValue"
+    },
+    {
+      "id": "circle-area",
+      "name": "Area of a Circle",
+      "category": "geometry",
+      "tags": ["circle", "area", "radius", "pi"],
+      "formula": "A = πr²",
+      "latex": "A = \\pi r^2",
+      "description": "Computes the area enclosed by a circle.",
+      "variables": {
+        "r": "radius"
+      },
+      "examples": [
+        { "input": { "r": 5 }, "output": 78.5398 }
+      ],
+      "solvable": true,
+      "solverFn": "circleArea"
+    },
+    {
+      "id": "circle-circumference",
+      "name": "Circumference of a Circle",
+      "category": "geometry",
+      "tags": ["circle", "circumference", "perimeter", "diameter"],
+      "formula": "C = 2πr = πd",
+      "latex": "C = 2\\pi r",
+      "description": "Computes the circumference (perimeter) of a circle.",
+      "variables": {
+        "r": "radius"
+      },
+      "examples": [
+        { "input": { "r": 5 }, "output": 31.4159 }
+      ],
+      "solvable": true,
+      "solverFn": "circleCircumference"
+    },
+    {
+      "id": "triangle-area",
+      "name": "Area of a Triangle",
+      "category": "geometry",
+      "tags": ["triangle", "area", "base", "height"],
+      "formula": "A = (1/2) · b · h",
+      "latex": "A = \\frac{1}{2}bh",
+      "description": "Computes the area of a triangle from base and height.",
+      "variables": {
+        "b": "base length",
+        "h": "height (perpendicular to base)"
+      },
+      "examples": [
+        { "input": { "b": 10, "h": 5 }, "output": 25 }
+      ],
+      "solvable": true,
+      "solverFn": "triangleArea"
+    },
+    {
+      "id": "herons-formula",
+      "name": "Heron's Formula",
+      "category": "geometry",
+      "tags": ["triangle", "area", "sides", "heron"],
+      "formula": "A = √(s(s-a)(s-b)(s-c)), where s = (a+b+c)/2",
+      "latex": "A = \\sqrt{s(s-a)(s-b)(s-c)}, \\quad s = \\frac{a+b+c}{2}",
+      "description": "Computes the area of a triangle from its three side lengths.",
+      "variables": {
+        "a": "first side",
+        "b": "second side",
+        "c": "third side"
+      },
+      "examples": [
+        { "input": { "a": 3, "b": 4, "c": 5 }, "output": 6 }
+      ],
+      "solvable": true,
+      "solverFn": "herons"
+    },
+    {
+      "id": "pythagorean-theorem",
+      "name": "Pythagorean Theorem",
+      "category": "geometry",
+      "tags": ["triangle", "right", "hypotenuse", "pythagorean", "legs"],
+      "formula": "c² = a² + b²  →  c = √(a² + b²)",
+      "latex": "c = \\sqrt{a^2 + b^2}",
+      "description": "Relates the sides of a right triangle: the square of the hypotenuse equals the sum of the squares of the other two sides.",
+      "variables": {
+        "a": "first leg",
+        "b": "second leg"
+      },
+      "examples": [
+        { "input": { "a": 3, "b": 4 }, "output": 5 }
+      ],
+      "solvable": true,
+      "solverFn": "pythagorean"
+    },
+    {
+      "id": "distance-formula",
+      "name": "Distance Formula (2D)",
+      "category": "geometry",
+      "tags": ["distance", "points", "coordinates", "2d"],
+      "formula": "d = √((x₂-x₁)² + (y₂-y₁)²)",
+      "latex": "d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}",
+      "description": "Computes the Euclidean distance between two points in a 2D plane.",
+      "variables": {
+        "x1": "x-coordinate of first point",
+        "y1": "y-coordinate of first point",
+        "x2": "x-coordinate of second point",
+        "y2": "y-coordinate of second point"
+      },
+      "examples": [
+        { "input": { "x1": 0, "y1": 0, "x2": 3, "y2": 4 }, "output": 5 }
+      ],
+      "solvable": true,
+      "solverFn": "distance2D"
+    },
+    {
+      "id": "midpoint-formula",
+      "name": "Midpoint Formula",
+      "category": "geometry",
+      "tags": ["midpoint", "coordinates", "average", "2d"],
+      "formula": "M = ((x₁+x₂)/2, (y₁+y₂)/2)",
+      "latex": "M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+      "description": "Finds the midpoint between two points in 2D space.",
+      "variables": {
+        "x1": "x-coordinate of first point",
+        "y1": "y-coordinate of first point",
+        "x2": "x-coordinate of second point",
+        "y2": "y-coordinate of second point"
+      },
+      "examples": [
+        { "input": { "x1": 2, "y1": 3, "x2": 8, "y2": 7 }, "output": [5, 5] }
+      ],
+      "solvable": true,
+      "solverFn": "midpoint"
+    },
+    {
+      "id": "slope-formula",
+      "name": "Slope of a Line",
+      "category": "geometry",
+      "tags": ["slope", "line", "gradient", "rise-over-run"],
+      "formula": "m = (y₂ - y₁) / (x₂ - x₁)",
+      "latex": "m = \\frac{y_2 - y_1}{x_2 - x_1}",
+      "description": "Computes the slope (gradient) of a line through two points.",
+      "variables": {
+        "x1": "x-coordinate of first point",
+        "y1": "y-coordinate of first point",
+        "x2": "x-coordinate of second point",
+        "y2": "y-coordinate of second point"
+      },
+      "examples": [
+        { "input": { "x1": 1, "y1": 2, "x2": 3, "y2": 8 }, "output": 3 }
+      ],
+      "solvable": true,
+      "solverFn": "slope"
+    },
+    {
+      "id": "sphere-volume",
+      "name": "Volume of a Sphere",
+      "category": "geometry",
+      "tags": ["sphere", "volume", "3d", "radius"],
+      "formula": "V = (4/3)πr³",
+      "latex": "V = \\frac{4}{3}\\pi r^3",
+      "description": "Computes the volume of a sphere.",
+      "variables": {
+        "r": "radius"
+      },
+      "examples": [
+        { "input": { "r": 3 }, "output": 113.0973 }
+      ],
+      "solvable": true,
+      "solverFn": "sphereVolume"
+    },
+    {
+      "id": "sphere-surface-area",
+      "name": "Surface Area of a Sphere",
+      "category": "geometry",
+      "tags": ["sphere", "surface-area", "3d", "radius"],
+      "formula": "A = 4πr²",
+      "latex": "A = 4\\pi r^2",
+      "description": "Computes the surface area of a sphere.",
+      "variables": {
+        "r": "radius"
+      },
+      "examples": [
+        { "input": { "r": 3 }, "output": 113.0973 }
+      ],
+      "solvable": true,
+      "solverFn": "sphereSurfaceArea"
+    },
+    {
+      "id": "cylinder-volume",
+      "name": "Volume of a Cylinder",
+      "category": "geometry",
+      "tags": ["cylinder", "volume", "3d", "radius", "height"],
+      "formula": "V = πr²h",
+      "latex": "V = \\pi r^2 h",
+      "description": "Computes the volume of a cylinder.",
+      "variables": {
+        "r": "radius of base",
+        "h": "height"
+      },
+      "examples": [
+        { "input": { "r": 3, "h": 5 }, "output": 141.3717 }
+      ],
+      "solvable": true,
+      "solverFn": "cylinderVolume"
+    },
+    {
+      "id": "cone-volume",
+      "name": "Volume of a Cone",
+      "category": "geometry",
+      "tags": ["cone", "volume", "3d", "radius", "height"],
+      "formula": "V = (1/3)πr²h",
+      "latex": "V = \\frac{1}{3}\\pi r^2 h",
+      "description": "Computes the volume of a cone.",
+      "variables": {
+        "r": "radius of base",
+        "h": "height"
+      },
+      "examples": [
+        { "input": { "r": 3, "h": 5 }, "output": 47.1239 }
+      ],
+      "solvable": true,
+      "solverFn": "coneVolume"
+    },
+    {
+      "id": "rectangle-area",
+      "name": "Area of a Rectangle",
+      "category": "geometry",
+      "tags": ["rectangle", "area", "length", "width"],
+      "formula": "A = l · w",
+      "latex": "A = l \\cdot w",
+      "description": "Computes the area of a rectangle.",
+      "variables": {
+        "l": "length",
+        "w": "width"
+      },
+      "examples": [
+        { "input": { "l": 5, "w": 3 }, "output": 15 }
+      ],
+      "solvable": true,
+      "solverFn": "rectangleArea"
+    },
+    {
+      "id": "trapezoid-area",
+      "name": "Area of a Trapezoid",
+      "category": "geometry",
+      "tags": ["trapezoid", "area", "parallel", "bases"],
+      "formula": "A = (1/2)(a + b) · h",
+      "latex": "A = \\frac{1}{2}(a+b)h",
+      "description": "Computes the area of a trapezoid from its two parallel sides and height.",
+      "variables": {
+        "a": "first parallel side (base)",
+        "b": "second parallel side (top)",
+        "h": "height"
+      },
+      "examples": [
+        { "input": { "a": 5, "b": 3, "h": 4 }, "output": 16 }
+      ],
+      "solvable": true,
+      "solverFn": "trapezoidArea"
+    },
+    {
+      "id": "sin-cos-tan",
+      "name": "Basic Trigonometric Ratios",
+      "category": "trigonometry",
+      "tags": ["sin", "cos", "tan", "right-triangle", "soh-cah-toa"],
+      "formula": "sin(θ) = opp/hyp  |  cos(θ) = adj/hyp  |  tan(θ) = opp/adj",
+      "latex": "\\sin\\theta = \\frac{\\text{opp}}{\\text{hyp}}, \\quad \\cos\\theta = \\frac{\\text{adj}}{\\text{hyp}}, \\quad \\tan\\theta = \\frac{\\text{opp}}{\\text{adj}}",
+      "description": "Fundamental trigonometric ratios in a right triangle (SOH-CAH-TOA).",
+      "variables": {
+        "theta": "angle in radians or degrees",
+        "opp": "opposite side",
+        "adj": "adjacent side",
+        "hyp": "hypotenuse"
+      },
+      "examples": [],
+      "solvable": true,
+      "solverFn": "trigRatios"
+    },
+    {
+      "id": "pythagorean-identity",
+      "name": "Pythagorean Trigonometric Identity",
+      "category": "trigonometry",
+      "tags": ["identity", "sin", "cos", "pythagorean"],
+      "formula": "sin²(θ) + cos²(θ) = 1",
+      "latex": "\\sin^2\\theta + \\cos^2\\theta = 1",
+      "description": "The fundamental Pythagorean trigonometric identity.",
+      "variables": {
+        "theta": "angle"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "law-of-sines",
+      "name": "Law of Sines",
+      "category": "trigonometry",
+      "tags": ["triangle", "law", "sines", "angles", "sides"],
+      "formula": "a/sin(A) = b/sin(B) = c/sin(C)",
+      "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}",
+      "description": "Relates the sides of a triangle to the sines of their opposite angles.",
+      "variables": {
+        "a": "side opposite angle A",
+        "A": "angle opposite side a (radians)",
+        "b": "side opposite angle B",
+        "B": "angle opposite side b (radians)"
+      },
+      "examples": [
+        { "input": { "a": 7, "A": 0.5236, "B": 1.0472 }, "output": 12.1244 }
+      ],
+      "solvable": true,
+      "solverFn": "lawOfSines"
+    },
+    {
+      "id": "law-of-cosines",
+      "name": "Law of Cosines",
+      "category": "trigonometry",
+      "tags": ["triangle", "law", "cosines", "angles", "sides"],
+      "formula": "c² = a² + b² - 2ab·cos(C)",
+      "latex": "c^2 = a^2 + b^2 - 2ab\\cos C",
+      "description": "Relates the sides and angles of a triangle. Generalizes the Pythagorean theorem.",
+      "variables": {
+        "a": "first side",
+        "b": "second side",
+        "C": "angle between sides a and b (radians)"
+      },
+      "examples": [
+        { "input": { "a": 5, "b": 7, "C": 1.0472 }, "output": 6.245 }
+      ],
+      "solvable": true,
+      "solverFn": "lawOfCosines"
+    },
+    {
+      "id": "double-angle-sin",
+      "name": "Double Angle Formula (Sine)",
+      "category": "trigonometry",
+      "tags": ["double-angle", "sin", "identity"],
+      "formula": "sin(2θ) = 2·sin(θ)·cos(θ)",
+      "latex": "\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta",
+      "description": "Expresses sin(2θ) in terms of sin(θ) and cos(θ).",
+      "variables": { "theta": "angle in radians" },
+      "examples": [
+        { "input": { "theta": 0.5236 }, "output": 0.866 }
+      ],
+      "solvable": true,
+      "solverFn": "doubleAngleSin"
+    },
+    {
+      "id": "double-angle-cos",
+      "name": "Double Angle Formula (Cosine)",
+      "category": "trigonometry",
+      "tags": ["double-angle", "cos", "identity"],
+      "formula": "cos(2θ) = cos²(θ) - sin²(θ) = 2cos²(θ) - 1 = 1 - 2sin²(θ)",
+      "latex": "\\cos(2\\theta) = \\cos^2\\theta - \\sin^2\\theta",
+      "description": "Three equivalent forms for cos(2θ).",
+      "variables": { "theta": "angle in radians" },
+      "examples": [
+        { "input": { "theta": 0.5236 }, "output": 0.5 }
+      ],
+      "solvable": true,
+      "solverFn": "doubleAngleCos"
+    },
+    {
+      "id": "radians-degrees",
+      "name": "Radians to Degrees Conversion",
+      "category": "trigonometry",
+      "tags": ["radians", "degrees", "conversion", "angle"],
+      "formula": "degrees = radians × (180/π)  |  radians = degrees × (π/180)",
+      "latex": "\\text{deg} = \\text{rad} \\times \\frac{180}{\\pi}",
+      "description": "Converts between radians and degrees.",
+      "variables": {
+        "radians": "angle in radians",
+        "degrees": "angle in degrees"
+      },
+      "examples": [
+        { "input": { "radians": 3.14159 }, "output": 180 }
+      ],
+      "solvable": true,
+      "solverFn": "radiansToDegrees"
+    },
+    {
+      "id": "derivative-power-rule",
+      "name": "Power Rule (Derivative)",
+      "category": "calculus",
+      "tags": ["derivative", "power", "differentiation", "basic"],
+      "formula": "d/dx [xⁿ] = n·xⁿ⁻¹",
+      "latex": "\\frac{d}{dx} x^n = nx^{n-1}",
+      "description": "The power rule for differentiation.",
+      "variables": {
+        "n": "exponent",
+        "x": "variable value"
+      },
+      "examples": [
+        { "input": { "n": 3, "x": 2 }, "output": 12 }
+      ],
+      "solvable": true,
+      "solverFn": "powerRuleDerivative"
+    },
+    {
+      "id": "derivative-product-rule",
+      "name": "Product Rule (Derivative)",
+      "category": "calculus",
+      "tags": ["derivative", "product", "differentiation"],
+      "formula": "d/dx [f·g] = f'·g + f·g'",
+      "latex": "\\frac{d}{dx}[f \\cdot g] = f'g + fg'",
+      "description": "Derivative of a product of two functions.",
+      "variables": {
+        "f": "first function",
+        "g": "second function",
+        "f_prime": "derivative of first function",
+        "g_prime": "derivative of second function"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "derivative-quotient-rule",
+      "name": "Quotient Rule (Derivative)",
+      "category": "calculus",
+      "tags": ["derivative", "quotient", "differentiation"],
+      "formula": "d/dx [f/g] = (f'·g - f·g') / g²",
+      "latex": "\\frac{d}{dx}\\left[\\frac{f}{g}\\right] = \\frac{f'g - fg'}{g^2}",
+      "description": "Derivative of a quotient of two functions.",
+      "variables": {
+        "f": "numerator function",
+        "g": "denominator function",
+        "f_prime": "derivative of numerator",
+        "g_prime": "derivative of denominator"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "derivative-chain-rule",
+      "name": "Chain Rule (Derivative)",
+      "category": "calculus",
+      "tags": ["derivative", "chain", "composition", "differentiation"],
+      "formula": "d/dx [f(g(x))] = f'(g(x)) · g'(x)",
+      "latex": "\\frac{d}{dx}[f(g(x))] = f'(g(x)) \\cdot g'(x)",
+      "description": "Derivative of a composite function.",
+      "variables": {},
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "integral-power-rule",
+      "name": "Power Rule (Integral)",
+      "category": "calculus",
+      "tags": ["integral", "power", "antiderivative", "integration"],
+      "formula": "∫xⁿ dx = xⁿ⁺¹/(n+1) + C,  n ≠ -1",
+      "latex": "\\int x^n \\, dx = \\frac{x^{n+1}}{n+1} + C, \\quad n \\neq -1",
+      "description": "The power rule for integration (antiderivative).",
+      "variables": {
+        "n": "exponent (n ≠ -1)",
+        "x": "variable value"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "definite-integral",
+      "name": "Fundamental Theorem of Calculus",
+      "category": "calculus",
+      "tags": ["integral", "definite", "fundamental", "theorem", "antiderivative"],
+      "formula": "∫[a to b] f(x) dx = F(b) - F(a), where F'(x) = f(x)",
+      "latex": "\\int_a^b f(x)\\,dx = F(b) - F(a)",
+      "description": "Connects differentiation and integration. The definite integral equals the antiderivative evaluated at the bounds.",
+      "variables": {
+        "a": "lower bound",
+        "b": "upper bound"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "limit-definition-derivative",
+      "name": "Limit Definition of Derivative",
+      "category": "calculus",
+      "tags": ["limit", "derivative", "definition", "first-principles"],
+      "formula": "f'(x) = lim[h→0] (f(x+h) - f(x)) / h",
+      "latex": "f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}",
+      "description": "The formal definition of the derivative using limits.",
+      "variables": {},
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "euler-formula",
+      "name": "Euler's Formula",
+      "category": "calculus",
+      "tags": ["euler", "complex", "exponential", "imaginary"],
+      "formula": "e^(iθ) = cos(θ) + i·sin(θ)",
+      "latex": "e^{i\\theta} = \\cos\\theta + i\\sin\\theta",
+      "description": "Relates the complex exponential to trigonometric functions. When θ = π, gives Euler's identity: e^(iπ) + 1 = 0.",
+      "variables": {
+        "theta": "angle in radians"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "taylor-series",
+      "name": "Taylor Series",
+      "category": "calculus",
+      "tags": ["taylor", "series", "expansion", "approximation", "maclaurin"],
+      "formula": "f(x) = Σ(n=0 to ∞) f⁽ⁿ⁾(a)/n! · (x-a)ⁿ",
+      "latex": "f(x) = \\sum_{n=0}^{\\infty} \\frac{f^{(n)}(a)}{n!}(x-a)^n",
+      "description": "Represents a function as an infinite sum of terms calculated from its derivatives at a single point.",
+      "variables": {
+        "a": "center of expansion"
+      },
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "lhopitals-rule",
+      "name": "L'Hopital's Rule",
+      "category": "calculus",
+      "tags": ["limit", "lhopital", "indeterminate", "0/0", "inf/inf"],
+      "formula": "lim[x→c] f(x)/g(x) = lim[x→c] f'(x)/g'(x)  (when 0/0 or ∞/∞)",
+      "latex": "\\lim_{x \\to c} \\frac{f(x)}{g(x)} = \\lim_{x \\to c} \\frac{f'(x)}{g'(x)}",
+      "description": "Evaluates limits of indeterminate forms (0/0 or ∞/∞) by differentiating numerator and denominator.",
+      "variables": {},
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "mean",
+      "name": "Arithmetic Mean",
+      "category": "statistics",
+      "tags": ["mean", "average", "central-tendency"],
+      "formula": "μ = (Σxᵢ) / n",
+      "latex": "\\mu = \\frac{\\sum x_i}{n}",
+      "description": "The arithmetic mean (average) of a dataset.",
+      "variables": {
+        "values": "array of numbers"
+      },
+      "examples": [
+        { "input": { "values": [2, 4, 6, 8, 10] }, "output": 6 }
+      ],
+      "solvable": true,
+      "solverFn": "mean"
+    },
+    {
+      "id": "median",
+      "name": "Median",
+      "category": "statistics",
+      "tags": ["median", "middle", "central-tendency"],
+      "formula": "Middle value when data is sorted (average of two middle values if n is even)",
+      "latex": "\\tilde{x} = \\text{middle value of sorted data}",
+      "description": "The middle value in a sorted dataset.",
+      "variables": {
+        "values": "array of numbers"
+      },
+      "examples": [
+        { "input": { "values": [1, 3, 5, 7, 9] }, "output": 5 }
+      ],
+      "solvable": true,
+      "solverFn": "median"
+    },
+    {
+      "id": "mode",
+      "name": "Mode",
+      "category": "statistics",
+      "tags": ["mode", "frequency", "central-tendency"],
+      "formula": "Most frequently occurring value(s)",
+      "latex": "\\text{Mode} = \\text{most frequent value}",
+      "description": "The value(s) that appear most frequently in a dataset.",
+      "variables": {
+        "values": "array of numbers"
+      },
+      "examples": [
+        { "input": { "values": [1, 2, 2, 3, 4] }, "output": [2] }
+      ],
+      "solvable": true,
+      "solverFn": "mode"
+    },
+    {
+      "id": "variance",
+      "name": "Variance",
+      "category": "statistics",
+      "tags": ["variance", "spread", "dispersion"],
+      "formula": "σ² = Σ(xᵢ - μ)² / n  (population)  |  s² = Σ(xᵢ - x̄)² / (n-1)  (sample)",
+      "latex": "\\sigma^2 = \\frac{\\sum(x_i - \\mu)^2}{n}",
+      "description": "Measures the average squared deviation from the mean.",
+      "variables": {
+        "values": "array of numbers"
+      },
+      "examples": [
+        { "input": { "values": [2, 4, 4, 4, 5, 5, 7, 9] }, "output": 4 }
+      ],
+      "solvable": true,
+      "solverFn": "variance"
+    },
+    {
+      "id": "standard-deviation",
+      "name": "Standard Deviation",
+      "category": "statistics",
+      "tags": ["standard-deviation", "spread", "dispersion", "sigma"],
+      "formula": "σ = √(Σ(xᵢ - μ)² / n)",
+      "latex": "\\sigma = \\sqrt{\\frac{\\sum(x_i - \\mu)^2}{n}}",
+      "description": "The square root of variance. Measures the spread of data around the mean.",
+      "variables": {
+        "values": "array of numbers"
+      },
+      "examples": [
+        { "input": { "values": [2, 4, 4, 4, 5, 5, 7, 9] }, "output": 2 }
+      ],
+      "solvable": true,
+      "solverFn": "standardDeviation"
+    },
+    {
+      "id": "z-score",
+      "name": "Z-Score",
+      "category": "statistics",
+      "tags": ["z-score", "standard-score", "normal", "deviation"],
+      "formula": "z = (x - μ) / σ",
+      "latex": "z = \\frac{x - \\mu}{\\sigma}",
+      "description": "Measures how many standard deviations a value is from the mean.",
+      "variables": {
+        "x": "observed value",
+        "mu": "mean",
+        "sigma": "standard deviation"
+      },
+      "examples": [
+        { "input": { "x": 85, "mu": 70, "sigma": 10 }, "output": 1.5 }
+      ],
+      "solvable": true,
+      "solverFn": "zScore"
+    },
+    {
+      "id": "correlation-coefficient",
+      "name": "Pearson Correlation Coefficient",
+      "category": "statistics",
+      "tags": ["correlation", "pearson", "linear", "relationship", "r-value"],
+      "formula": "r = Σ((xᵢ-x̄)(yᵢ-ȳ)) / √(Σ(xᵢ-x̄)² · Σ(yᵢ-ȳ)²)",
+      "latex": "r = \\frac{\\sum(x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum(x_i - \\bar{x})^2 \\cdot \\sum(y_i - \\bar{y})^2}}",
+      "description": "Measures the linear correlation between two datasets. Ranges from -1 to 1.",
+      "variables": {
+        "xValues": "first dataset (array)",
+        "yValues": "second dataset (array)"
+      },
+      "examples": [
+        { "input": { "xValues": [1, 2, 3, 4, 5], "yValues": [2, 4, 6, 8, 10] }, "output": 1 }
+      ],
+      "solvable": true,
+      "solverFn": "pearsonCorrelation"
+    },
+    {
+      "id": "linear-regression",
+      "name": "Simple Linear Regression",
+      "category": "statistics",
+      "tags": ["regression", "linear", "best-fit", "slope", "intercept"],
+      "formula": "y = mx + b, where m = (nΣxy - ΣxΣy)/(nΣx² - (Σx)²), b = (Σy - mΣx)/n",
+      "latex": "\\hat{y} = mx + b",
+      "description": "Finds the best-fit line through a set of data points using least squares.",
+      "variables": {
+        "xValues": "independent variable data (array)",
+        "yValues": "dependent variable data (array)"
+      },
+      "examples": [
+        { "input": { "xValues": [1, 2, 3, 4, 5], "yValues": [2, 4, 5, 4, 5] }, "output": { "m": 0.6, "b": 2.2 } }
+      ],
+      "solvable": true,
+      "solverFn": "linearRegression"
+    },
+    {
+      "id": "permutation",
+      "name": "Permutation",
+      "category": "combinatorics",
+      "tags": ["permutation", "arrangement", "order", "counting"],
+      "formula": "P(n, r) = n! / (n - r)!",
+      "latex": "P(n,r) = \\frac{n!}{(n-r)!}",
+      "description": "Number of ordered arrangements of r items from n items.",
+      "variables": {
+        "n": "total items",
+        "r": "items to arrange"
+      },
+      "examples": [
+        { "input": { "n": 5, "r": 3 }, "output": 60 }
+      ],
+      "solvable": true,
+      "solverFn": "permutation"
+    },
+    {
+      "id": "combination",
+      "name": "Combination",
+      "category": "combinatorics",
+      "tags": ["combination", "choose", "selection", "counting", "binomial-coefficient"],
+      "formula": "C(n, r) = n! / (r!(n-r)!)",
+      "latex": "\\binom{n}{r} = \\frac{n!}{r!(n-r)!}",
+      "description": "Number of ways to choose r items from n items (order doesn't matter).",
+      "variables": {
+        "n": "total items",
+        "r": "items to choose"
+      },
+      "examples": [
+        { "input": { "n": 5, "r": 3 }, "output": 10 }
+      ],
+      "solvable": true,
+      "solverFn": "combination"
+    },
+    {
+      "id": "factorial",
+      "name": "Factorial",
+      "category": "combinatorics",
+      "tags": ["factorial", "product", "counting"],
+      "formula": "n! = n × (n-1) × (n-2) × ... × 1",
+      "latex": "n! = \\prod_{k=1}^{n} k",
+      "description": "Product of all positive integers up to n. 0! = 1 by definition.",
+      "variables": {
+        "n": "non-negative integer"
+      },
+      "examples": [
+        { "input": { "n": 5 }, "output": 120 },
+        { "input": { "n": 0 }, "output": 1 }
+      ],
+      "solvable": true,
+      "solverFn": "factorial"
+    },
+    {
+      "id": "probability-basic",
+      "name": "Basic Probability",
+      "category": "probability",
+      "tags": ["probability", "event", "favorable", "total"],
+      "formula": "P(A) = favorable outcomes / total outcomes",
+      "latex": "P(A) = \\frac{|A|}{|S|}",
+      "description": "The probability of an event occurring.",
+      "variables": {
+        "favorable": "number of favorable outcomes",
+        "total": "total number of outcomes"
+      },
+      "examples": [
+        { "input": { "favorable": 3, "total": 6 }, "output": 0.5 }
+      ],
+      "solvable": true,
+      "solverFn": "basicProbability"
+    },
+    {
+      "id": "bayes-theorem",
+      "name": "Bayes' Theorem",
+      "category": "probability",
+      "tags": ["bayes", "conditional", "posterior", "prior"],
+      "formula": "P(A|B) = P(B|A) · P(A) / P(B)",
+      "latex": "P(A|B) = \\frac{P(B|A) \\cdot P(A)}{P(B)}",
+      "description": "Computes the posterior probability of A given B using prior probabilities.",
+      "variables": {
+        "pA": "P(A) - prior probability of A",
+        "pB": "P(B) - probability of B",
+        "pBgivenA": "P(B|A) - probability of B given A"
+      },
+      "examples": [
+        { "input": { "pA": 0.01, "pBgivenA": 0.9, "pB": 0.05 }, "output": 0.18 }
+      ],
+      "solvable": true,
+      "solverFn": "bayesTheorem"
+    },
+    {
+      "id": "expected-value",
+      "name": "Expected Value",
+      "category": "probability",
+      "tags": ["expected", "value", "mean", "expectation"],
+      "formula": "E[X] = Σ xᵢ · P(xᵢ)",
+      "latex": "E[X] = \\sum x_i \\cdot P(x_i)",
+      "description": "The weighted average of all possible values of a random variable.",
+      "variables": {
+        "values": "possible values (array)",
+        "probabilities": "corresponding probabilities (array)"
+      },
+      "examples": [
+        { "input": { "values": [1, 2, 3, 4, 5, 6], "probabilities": [0.1667, 0.1667, 0.1667, 0.1667, 0.1667, 0.1667] }, "output": 3.5 }
+      ],
+      "solvable": true,
+      "solverFn": "expectedValue"
+    },
+    {
+      "id": "binomial-probability",
+      "name": "Binomial Probability",
+      "category": "probability",
+      "tags": ["binomial", "probability", "trials", "success"],
+      "formula": "P(X=k) = C(n,k) · pᵏ · (1-p)ⁿ⁻ᵏ",
+      "latex": "P(X=k) = \\binom{n}{k} p^k (1-p)^{n-k}",
+      "description": "Probability of exactly k successes in n independent Bernoulli trials.",
+      "variables": {
+        "n": "number of trials",
+        "k": "number of successes",
+        "p": "probability of success on each trial"
+      },
+      "examples": [
+        { "input": { "n": 10, "k": 3, "p": 0.5 }, "output": 0.1172 }
+      ],
+      "solvable": true,
+      "solverFn": "binomialProbability"
+    },
+    {
+      "id": "normal-distribution-pdf",
+      "name": "Normal Distribution (PDF)",
+      "category": "probability",
+      "tags": ["normal", "gaussian", "bell-curve", "distribution", "pdf"],
+      "formula": "f(x) = (1/(σ√(2π))) · e^(-(x-μ)²/(2σ²))",
+      "latex": "f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}} e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}",
+      "description": "The probability density function of the normal (Gaussian) distribution.",
+      "variables": {
+        "x": "value",
+        "mu": "mean",
+        "sigma": "standard deviation"
+      },
+      "examples": [
+        { "input": { "x": 0, "mu": 0, "sigma": 1 }, "output": 0.3989 }
+      ],
+      "solvable": true,
+      "solverFn": "normalPDF"
+    },
+    {
+      "id": "dot-product",
+      "name": "Dot Product",
+      "category": "linear-algebra",
+      "tags": ["dot", "product", "scalar", "vectors"],
+      "formula": "a · b = Σ aᵢbᵢ = |a||b|cos(θ)",
+      "latex": "\\mathbf{a} \\cdot \\mathbf{b} = \\sum a_i b_i",
+      "description": "The scalar (dot) product of two vectors.",
+      "variables": {
+        "a": "first vector (array)",
+        "b": "second vector (array)"
+      },
+      "examples": [
+        { "input": { "a": [1, 2, 3], "b": [4, 5, 6] }, "output": 32 }
+      ],
+      "solvable": true,
+      "solverFn": "dotProduct"
+    },
+    {
+      "id": "cross-product",
+      "name": "Cross Product (3D)",
+      "category": "linear-algebra",
+      "tags": ["cross", "product", "vector", "3d"],
+      "formula": "a × b = (a₂b₃-a₃b₂, a₃b₁-a₁b₃, a₁b₂-a₂b₁)",
+      "latex": "\\mathbf{a} \\times \\mathbf{b} = (a_2b_3 - a_3b_2,\\; a_3b_1 - a_1b_3,\\; a_1b_2 - a_2b_1)",
+      "description": "The vector (cross) product of two 3D vectors. Result is perpendicular to both.",
+      "variables": {
+        "a": "first 3D vector (array of 3)",
+        "b": "second 3D vector (array of 3)"
+      },
+      "examples": [
+        { "input": { "a": [1, 0, 0], "b": [0, 1, 0] }, "output": [0, 0, 1] }
+      ],
+      "solvable": true,
+      "solverFn": "crossProduct"
+    },
+    {
+      "id": "matrix-determinant-2x2",
+      "name": "2x2 Matrix Determinant",
+      "category": "linear-algebra",
+      "tags": ["matrix", "determinant", "2x2"],
+      "formula": "det([[a,b],[c,d]]) = ad - bc",
+      "latex": "\\det\\begin{pmatrix}a & b\\\\c & d\\end{pmatrix} = ad - bc",
+      "description": "Computes the determinant of a 2x2 matrix.",
+      "variables": {
+        "a": "top-left",
+        "b": "top-right",
+        "c": "bottom-left",
+        "d": "bottom-right"
+      },
+      "examples": [
+        { "input": { "a": 3, "b": 8, "c": 4, "d": 6 }, "output": -14 }
+      ],
+      "solvable": true,
+      "solverFn": "determinant2x2"
+    },
+    {
+      "id": "matrix-determinant-3x3",
+      "name": "3x3 Matrix Determinant",
+      "category": "linear-algebra",
+      "tags": ["matrix", "determinant", "3x3"],
+      "formula": "det(A) = a(ei-fh) - b(di-fg) + c(dh-eg) for [[a,b,c],[d,e,f],[g,h,i]]",
+      "latex": "\\det(A) = a(ei-fh) - b(di-fg) + c(dh-eg)",
+      "description": "Computes the determinant of a 3x3 matrix using cofactor expansion.",
+      "variables": {
+        "matrix": "3x3 matrix (array of arrays)"
+      },
+      "examples": [
+        { "input": { "matrix": [[1,2,3],[4,5,6],[7,8,9]] }, "output": 0 }
+      ],
+      "solvable": true,
+      "solverFn": "determinant3x3"
+    },
+    {
+      "id": "vector-magnitude",
+      "name": "Vector Magnitude",
+      "category": "linear-algebra",
+      "tags": ["vector", "magnitude", "length", "norm"],
+      "formula": "|v| = √(v₁² + v₂² + ... + vₙ²)",
+      "latex": "|\\mathbf{v}| = \\sqrt{\\sum v_i^2}",
+      "description": "Computes the Euclidean norm (length) of a vector.",
+      "variables": {
+        "v": "vector (array of numbers)"
+      },
+      "examples": [
+        { "input": { "v": [3, 4] }, "output": 5 }
+      ],
+      "solvable": true,
+      "solverFn": "vectorMagnitude"
+    },
+    {
+      "id": "gcd",
+      "name": "Greatest Common Divisor (Euclidean Algorithm)",
+      "category": "number-theory",
+      "tags": ["gcd", "hcf", "euclidean", "divisor", "common"],
+      "formula": "gcd(a, b) = gcd(b, a mod b), gcd(a, 0) = a",
+      "latex": "\\gcd(a,b) = \\gcd(b, a \\bmod b)",
+      "description": "Finds the greatest common divisor of two integers using the Euclidean algorithm.",
+      "variables": {
+        "a": "first integer",
+        "b": "second integer"
+      },
+      "examples": [
+        { "input": { "a": 48, "b": 18 }, "output": 6 }
+      ],
+      "solvable": true,
+      "solverFn": "gcd"
+    },
+    {
+      "id": "lcm",
+      "name": "Least Common Multiple",
+      "category": "number-theory",
+      "tags": ["lcm", "multiple", "common"],
+      "formula": "lcm(a, b) = |a · b| / gcd(a, b)",
+      "latex": "\\text{lcm}(a,b) = \\frac{|a \\cdot b|}{\\gcd(a,b)}",
+      "description": "Finds the least common multiple of two integers.",
+      "variables": {
+        "a": "first integer",
+        "b": "second integer"
+      },
+      "examples": [
+        { "input": { "a": 4, "b": 6 }, "output": 12 }
+      ],
+      "solvable": true,
+      "solverFn": "lcm"
+    },
+    {
+      "id": "modular-exponentiation",
+      "name": "Modular Exponentiation",
+      "category": "number-theory",
+      "tags": ["modular", "exponentiation", "power", "mod"],
+      "formula": "result = base^exp mod m",
+      "latex": "\\text{result} = b^e \\bmod m",
+      "description": "Efficiently computes (base^exp) mod m using repeated squaring.",
+      "variables": {
+        "base": "base value",
+        "exp": "exponent",
+        "m": "modulus"
+      },
+      "examples": [
+        { "input": { "base": 2, "exp": 10, "m": 1000 }, "output": 24 }
+      ],
+      "solvable": true,
+      "solverFn": "modExp"
+    },
+    {
+      "id": "compound-interest",
+      "name": "Compound Interest",
+      "category": "financial-math",
+      "tags": ["compound", "interest", "finance", "investment", "growth"],
+      "formula": "A = P(1 + r/n)^(nt)",
+      "latex": "A = P\\left(1 + \\frac{r}{n}\\right)^{nt}",
+      "description": "Calculates the future value of an investment with compound interest.",
+      "variables": {
+        "P": "principal (initial investment)",
+        "r": "annual interest rate (decimal)",
+        "n": "compounding frequency per year",
+        "t": "time in years"
+      },
+      "examples": [
+        { "input": { "P": 1000, "r": 0.05, "n": 12, "t": 10 }, "output": 1647.01 }
+      ],
+      "solvable": true,
+      "solverFn": "compoundInterest"
+    },
+    {
+      "id": "simple-interest",
+      "name": "Simple Interest",
+      "category": "financial-math",
+      "tags": ["simple", "interest", "finance", "investment"],
+      "formula": "I = P · r · t  |  A = P(1 + rt)",
+      "latex": "A = P(1 + rt)",
+      "description": "Calculates simple interest and the total amount.",
+      "variables": {
+        "P": "principal",
+        "r": "annual interest rate (decimal)",
+        "t": "time in years"
+      },
+      "examples": [
+        { "input": { "P": 1000, "r": 0.05, "t": 3 }, "output": 1150 }
+      ],
+      "solvable": true,
+      "solverFn": "simpleInterest"
+    },
+    {
+      "id": "present-value",
+      "name": "Present Value",
+      "category": "financial-math",
+      "tags": ["present", "value", "discount", "finance", "time-value"],
+      "formula": "PV = FV / (1 + r)^t",
+      "latex": "PV = \\frac{FV}{(1+r)^t}",
+      "description": "Calculates the present value of a future sum, discounted at rate r.",
+      "variables": {
+        "FV": "future value",
+        "r": "discount rate per period (decimal)",
+        "t": "number of periods"
+      },
+      "examples": [
+        { "input": { "FV": 1000, "r": 0.05, "t": 5 }, "output": 783.53 }
+      ],
+      "solvable": true,
+      "solverFn": "presentValue"
+    },
+    {
+      "id": "pi",
+      "name": "Pi (π)",
+      "category": "constants",
+      "tags": ["pi", "constant", "circle", "ratio"],
+      "formula": "π ≈ 3.14159265358979...",
+      "latex": "\\pi \\approx 3.14159265358979",
+      "description": "The ratio of a circle's circumference to its diameter. An irrational number.",
+      "variables": {},
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "euler-number",
+      "name": "Euler's Number (e)",
+      "category": "constants",
+      "tags": ["e", "euler", "constant", "natural", "logarithm"],
+      "formula": "e ≈ 2.71828182845905...",
+      "latex": "e \\approx 2.71828182845905",
+      "description": "The base of the natural logarithm. Defined as lim(n→∞)(1+1/n)^n.",
+      "variables": {},
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "golden-ratio",
+      "name": "Golden Ratio (φ)",
+      "category": "constants",
+      "tags": ["golden", "ratio", "phi", "fibonacci"],
+      "formula": "φ = (1 + √5) / 2 ≈ 1.61803398875...",
+      "latex": "\\varphi = \\frac{1+\\sqrt{5}}{2}",
+      "description": "The golden ratio. Two quantities are in the golden ratio if their ratio equals the ratio of their sum to the larger quantity.",
+      "variables": {},
+      "examples": [],
+      "solvable": false
+    },
+    {
+      "id": "speed-distance-time",
+      "name": "Speed-Distance-Time",
+      "category": "physics-math",
+      "tags": ["speed", "distance", "time", "velocity", "motion"],
+      "formula": "d = v · t  |  v = d/t  |  t = d/v",
+      "latex": "d = vt",
+      "description": "Relates distance, speed (velocity), and time for uniform motion.",
+      "variables": {
+        "v": "speed/velocity",
+        "t": "time",
+        "d": "distance"
+      },
+      "examples": [
+        { "input": { "v": 60, "t": 2.5 }, "output": 150 }
+      ],
+      "solvable": true,
+      "solverFn": "speedDistanceTime"
+    },
+    {
+      "id": "kinematic-equations",
+      "name": "Kinematic Equations",
+      "category": "physics-math",
+      "tags": ["kinematics", "motion", "acceleration", "velocity", "displacement"],
+      "formula": "v = u + at  |  s = ut + (1/2)at²  |  v² = u² + 2as  |  s = (u+v)t/2",
+      "latex": "v = u + at, \\quad s = ut + \\frac{1}{2}at^2, \\quad v^2 = u^2 + 2as",
+      "description": "Four equations relating displacement, initial/final velocity, acceleration, and time for uniformly accelerated motion.",
+      "variables": {
+        "u": "initial velocity",
+        "v": "final velocity",
+        "a": "acceleration",
+        "t": "time",
+        "s": "displacement"
+      },
+      "examples": [
+        { "input": { "u": 0, "a": 9.8, "t": 3 }, "output": { "v": 29.4, "s": 44.1 } }
+      ],
+      "solvable": true,
+      "solverFn": "kinematics"
+    },
+    {
+      "id": "newtons-second-law",
+      "name": "Newton's Second Law",
+      "category": "physics-math",
+      "tags": ["force", "mass", "acceleration", "newton"],
+      "formula": "F = m · a",
+      "latex": "F = ma",
+      "description": "Force equals mass times acceleration.",
+      "variables": {
+        "m": "mass",
+        "a": "acceleration"
+      },
+      "examples": [
+        { "input": { "m": 10, "a": 9.8 }, "output": 98 }
+      ],
+      "solvable": true,
+      "solverFn": "newtonsSecondLaw"
+    },
+    {
+      "id": "work-energy",
+      "name": "Work-Energy",
+      "category": "physics-math",
+      "tags": ["work", "energy", "force", "displacement"],
+      "formula": "W = F · d · cos(θ)",
+      "latex": "W = Fd\\cos\\theta",
+      "description": "Work done by a force over a displacement.",
+      "variables": {
+        "F": "force",
+        "d": "displacement",
+        "theta": "angle between force and displacement (radians)"
+      },
+      "examples": [
+        { "input": { "F": 100, "d": 5, "theta": 0 }, "output": 500 }
+      ],
+      "solvable": true,
+      "solverFn": "workEnergy"
+    },
+    {
+      "id": "kinetic-energy",
+      "name": "Kinetic Energy",
+      "category": "physics-math",
+      "tags": ["kinetic", "energy", "velocity", "mass"],
+      "formula": "KE = (1/2)mv²",
+      "latex": "KE = \\frac{1}{2}mv^2",
+      "description": "The energy of an object due to its motion.",
+      "variables": {
+        "m": "mass",
+        "v": "velocity"
+      },
+      "examples": [
+        { "input": { "m": 10, "v": 5 }, "output": 125 }
+      ],
+      "solvable": true,
+      "solverFn": "kineticEnergy"
+    },
+    {
+      "id": "potential-energy",
+      "name": "Gravitational Potential Energy",
+      "category": "physics-math",
+      "tags": ["potential", "energy", "gravity", "height", "mass"],
+      "formula": "PE = mgh",
+      "latex": "PE = mgh",
+      "description": "Energy due to an object's position in a gravitational field.",
+      "variables": {
+        "m": "mass",
+        "g": "gravitational acceleration (9.8 m/s² on Earth)",
+        "h": "height"
+      },
+      "examples": [
+        { "input": { "m": 10, "g": 9.8, "h": 5 }, "output": 490 }
+      ],
+      "solvable": true,
+      "solverFn": "potentialEnergy"
+    }
+  ]
+}

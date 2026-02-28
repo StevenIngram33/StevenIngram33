@@ -1,0 +1,19 @@
+{
+  "name": "math-agent",
+  "version": "1.0.0",
+  "description": "An intelligent math agent with a comprehensive formula database",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "math-agent": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test src/tests/*.test.js",
+    "search": "node src/cli.js search",
+    "solve": "node src/cli.js solve",
+    "list": "node src/cli.js list"
+  },
+  "keywords": ["math", "formulas", "agent", "calculator", "algebra", "calculus", "geometry"],
+  "license": "MIT"
+}
