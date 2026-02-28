@@ -1,0 +1,488 @@
+{
+  "algebra": {
+    "quadratic_formula": {
+      "name": "Quadratic Formula",
+      "formula": "x = (-b ± sqrt(b² - 4ac)) / (2a)",
+      "description": "Solves quadratic equations of the form ax² + bx + c = 0",
+      "variables": {
+        "a": "coefficient of x²",
+        "b": "coefficient of x",
+        "c": "constant term"
+      },
+      "example": "For x² - 5x + 6 = 0: a=1, b=-5, c=6 → x = 2 or x = 3"
+    },
+    "difference_of_squares": {
+      "name": "Difference of Squares",
+      "formula": "a² - b² = (a + b)(a - b)",
+      "description": "Factorization of difference of two squares",
+      "variables": {
+        "a": "first term",
+        "b": "second term"
+      }
+    },
+    "binomial_expansion": {
+      "name": "Binomial Theorem",
+      "formula": "(a + b)ⁿ = Σ(k=0 to n) C(n,k) * a^(n-k) * b^k",
+      "description": "Expansion of binomial raised to power n",
+      "variables": {
+        "a": "first term",
+        "b": "second term",
+        "n": "power",
+        "C(n,k)": "binomial coefficient"
+      }
+    },
+    "sum_of_arithmetic_series": {
+      "name": "Arithmetic Series Sum",
+      "formula": "S = n/2 * (a₁ + aₙ) or S = n/2 * (2a₁ + (n-1)d)",
+      "description": "Sum of arithmetic sequence",
+      "variables": {
+        "n": "number of terms",
+        "a₁": "first term",
+        "aₙ": "last term",
+        "d": "common difference"
+      }
+    },
+    "sum_of_geometric_series": {
+      "name": "Geometric Series Sum",
+      "formula": "S = a₁(1 - rⁿ)/(1 - r) for r ≠ 1",
+      "description": "Sum of geometric sequence",
+      "variables": {
+        "a₁": "first term",
+        "r": "common ratio",
+        "n": "number of terms"
+      }
+    }
+  },
+  "calculus": {
+    "power_rule": {
+      "name": "Power Rule for Derivatives",
+      "formula": "d/dx(xⁿ) = n*x^(n-1)",
+      "description": "Derivative of power function",
+      "variables": {
+        "x": "variable",
+        "n": "power"
+      }
+    },
+    "product_rule": {
+      "name": "Product Rule",
+      "formula": "d/dx(f*g) = f'*g + f*g'",
+      "description": "Derivative of product of two functions",
+      "variables": {
+        "f": "first function",
+        "g": "second function"
+      }
+    },
+    "quotient_rule": {
+      "name": "Quotient Rule",
+      "formula": "d/dx(f/g) = (f'*g - f*g')/g²",
+      "description": "Derivative of quotient of two functions",
+      "variables": {
+        "f": "numerator function",
+        "g": "denominator function"
+      }
+    },
+    "chain_rule": {
+      "name": "Chain Rule",
+      "formula": "d/dx(f(g(x))) = f'(g(x)) * g'(x)",
+      "description": "Derivative of composite function",
+      "variables": {
+        "f": "outer function",
+        "g": "inner function"
+      }
+    },
+    "integration_by_parts": {
+      "name": "Integration by Parts",
+      "formula": "∫u dv = uv - ∫v du",
+      "description": "Integration technique for products",
+      "variables": {
+        "u": "first function",
+        "v": "second function"
+      }
+    },
+    "fundamental_theorem": {
+      "name": "Fundamental Theorem of Calculus",
+      "formula": "∫[a,b] f(x)dx = F(b) - F(a)",
+      "description": "Relates definite integral to antiderivative",
+      "variables": {
+        "f": "function",
+        "F": "antiderivative of f",
+        "a": "lower bound",
+        "b": "upper bound"
+      }
+    }
+  },
+  "geometry": {
+    "pythagorean_theorem": {
+      "name": "Pythagorean Theorem",
+      "formula": "a² + b² = c²",
+      "description": "Relationship between sides of right triangle",
+      "variables": {
+        "a": "first leg",
+        "b": "second leg",
+        "c": "hypotenuse"
+      }
+    },
+    "circle_area": {
+      "name": "Area of Circle",
+      "formula": "A = πr²",
+      "description": "Area of a circle",
+      "variables": {
+        "r": "radius",
+        "A": "area"
+      }
+    },
+    "circle_circumference": {
+      "name": "Circumference of Circle",
+      "formula": "C = 2πr",
+      "description": "Perimeter of a circle",
+      "variables": {
+        "r": "radius",
+        "C": "circumference"
+      }
+    },
+    "sphere_volume": {
+      "name": "Volume of Sphere",
+      "formula": "V = (4/3)πr³",
+      "description": "Volume of a sphere",
+      "variables": {
+        "r": "radius",
+        "V": "volume"
+      }
+    },
+    "sphere_surface_area": {
+      "name": "Surface Area of Sphere",
+      "formula": "A = 4πr²",
+      "description": "Surface area of a sphere",
+      "variables": {
+        "r": "radius",
+        "A": "surface area"
+      }
+    },
+    "triangle_area": {
+      "name": "Area of Triangle",
+      "formula": "A = (1/2)bh",
+      "description": "Area of a triangle",
+      "variables": {
+        "b": "base",
+        "h": "height",
+        "A": "area"
+      }
+    },
+    "heron_formula": {
+      "name": "Heron's Formula",
+      "formula": "A = sqrt(s(s-a)(s-b)(s-c)) where s = (a+b+c)/2",
+      "description": "Area of triangle from side lengths",
+      "variables": {
+        "a": "side 1",
+        "b": "side 2",
+        "c": "side 3",
+        "s": "semi-perimeter"
+      }
+    }
+  },
+  "trigonometry": {
+    "sine_law": {
+      "name": "Law of Sines",
+      "formula": "a/sin(A) = b/sin(B) = c/sin(C)",
+      "description": "Relationship between sides and angles in triangle",
+      "variables": {
+        "a, b, c": "sides",
+        "A, B, C": "opposite angles"
+      }
+    },
+    "cosine_law": {
+      "name": "Law of Cosines",
+      "formula": "c² = a² + b² - 2ab*cos(C)",
+      "description": "Generalization of Pythagorean theorem",
+      "variables": {
+        "a, b, c": "sides",
+        "C": "angle opposite to side c"
+      }
+    },
+    "pythagorean_identity": {
+      "name": "Pythagorean Identity",
+      "formula": "sin²(θ) + cos²(θ) = 1",
+      "description": "Fundamental trigonometric identity",
+      "variables": {
+        "θ": "angle"
+      }
+    },
+    "double_angle_sine": {
+      "name": "Double Angle Formula (Sine)",
+      "formula": "sin(2θ) = 2sin(θ)cos(θ)",
+      "description": "Sine of double angle",
+      "variables": {
+        "θ": "angle"
+      }
+    },
+    "double_angle_cosine": {
+      "name": "Double Angle Formula (Cosine)",
+      "formula": "cos(2θ) = cos²(θ) - sin²(θ) = 2cos²(θ) - 1 = 1 - 2sin²(θ)",
+      "description": "Cosine of double angle",
+      "variables": {
+        "θ": "angle"
+      }
+    },
+    "sum_of_angles_sine": {
+      "name": "Sum of Angles (Sine)",
+      "formula": "sin(α + β) = sin(α)cos(β) + cos(α)sin(β)",
+      "description": "Sine of sum of two angles",
+      "variables": {
+        "α": "first angle",
+        "β": "second angle"
+      }
+    },
+    "sum_of_angles_cosine": {
+      "name": "Sum of Angles (Cosine)",
+      "formula": "cos(α + β) = cos(α)cos(β) - sin(α)sin(β)",
+      "description": "Cosine of sum of two angles",
+      "variables": {
+        "α": "first angle",
+        "β": "second angle"
+      }
+    }
+  },
+  "statistics": {
+    "mean": {
+      "name": "Arithmetic Mean",
+      "formula": "μ = (Σxᵢ)/n",
+      "description": "Average of a dataset",
+      "variables": {
+        "xᵢ": "individual values",
+        "n": "number of values",
+        "μ": "mean"
+      }
+    },
+    "variance": {
+      "name": "Variance",
+      "formula": "σ² = Σ(xᵢ - μ)²/n",
+      "description": "Measure of spread in dataset",
+      "variables": {
+        "xᵢ": "individual values",
+        "μ": "mean",
+        "n": "number of values",
+        "σ²": "variance"
+      }
+    },
+    "standard_deviation": {
+      "name": "Standard Deviation",
+      "formula": "σ = sqrt(Σ(xᵢ - μ)²/n)",
+      "description": "Square root of variance",
+      "variables": {
+        "xᵢ": "individual values",
+        "μ": "mean",
+        "n": "number of values",
+        "σ": "standard deviation"
+      }
+    },
+    "combination": {
+      "name": "Combination",
+      "formula": "C(n,r) = n!/(r!(n-r)!)",
+      "description": "Number of ways to choose r items from n items",
+      "variables": {
+        "n": "total items",
+        "r": "items to choose"
+      }
+    },
+    "permutation": {
+      "name": "Permutation",
+      "formula": "P(n,r) = n!/(n-r)!",
+      "description": "Number of ordered arrangements of r items from n items",
+      "variables": {
+        "n": "total items",
+        "r": "items to arrange"
+      }
+    },
+    "normal_distribution": {
+      "name": "Normal Distribution PDF",
+      "formula": "f(x) = (1/(σ*sqrt(2π))) * e^(-(x-μ)²/(2σ²))",
+      "description": "Probability density function of normal distribution",
+      "variables": {
+        "x": "value",
+        "μ": "mean",
+        "σ": "standard deviation"
+      }
+    },
+    "z_score": {
+      "name": "Z-Score",
+      "formula": "z = (x - μ)/σ",
+      "description": "Number of standard deviations from mean",
+      "variables": {
+        "x": "value",
+        "μ": "mean",
+        "σ": "standard deviation"
+      }
+    }
+  },
+  "linear_algebra": {
+    "dot_product": {
+      "name": "Dot Product",
+      "formula": "a·b = Σaᵢbᵢ = |a||b|cos(θ)",
+      "description": "Scalar product of two vectors",
+      "variables": {
+        "a, b": "vectors",
+        "θ": "angle between vectors"
+      }
+    },
+    "cross_product_magnitude": {
+      "name": "Cross Product Magnitude",
+      "formula": "|a×b| = |a||b|sin(θ)",
+      "description": "Magnitude of cross product",
+      "variables": {
+        "a, b": "vectors",
+        "θ": "angle between vectors"
+      }
+    },
+    "matrix_determinant_2x2": {
+      "name": "2x2 Matrix Determinant",
+      "formula": "det([[a,b],[c,d]]) = ad - bc",
+      "description": "Determinant of 2x2 matrix",
+      "variables": {
+        "a, b, c, d": "matrix elements"
+      }
+    },
+    "eigenvalue_equation": {
+      "name": "Eigenvalue Equation",
+      "formula": "Av = λv",
+      "description": "Eigenvalue and eigenvector relationship",
+      "variables": {
+        "A": "matrix",
+        "v": "eigenvector",
+        "λ": "eigenvalue"
+      }
+    }
+  },
+  "physics": {
+    "newton_second_law": {
+      "name": "Newton's Second Law",
+      "formula": "F = ma",
+      "description": "Force equals mass times acceleration",
+      "variables": {
+        "F": "force (N)",
+        "m": "mass (kg)",
+        "a": "acceleration (m/s²)"
+      }
+    },
+    "kinetic_energy": {
+      "name": "Kinetic Energy",
+      "formula": "KE = (1/2)mv²",
+      "description": "Energy of motion",
+      "variables": {
+        "m": "mass (kg)",
+        "v": "velocity (m/s)",
+        "KE": "kinetic energy (J)"
+      }
+    },
+    "potential_energy": {
+      "name": "Gravitational Potential Energy",
+      "formula": "PE = mgh",
+      "description": "Energy due to position in gravitational field",
+      "variables": {
+        "m": "mass (kg)",
+        "g": "gravitational acceleration (m/s²)",
+        "h": "height (m)",
+        "PE": "potential energy (J)"
+      }
+    },
+    "work": {
+      "name": "Work",
+      "formula": "W = F·d·cos(θ)",
+      "description": "Work done by force over distance",
+      "variables": {
+        "F": "force (N)",
+        "d": "displacement (m)",
+        "θ": "angle between force and displacement"
+      }
+    },
+    "power": {
+      "name": "Power",
+      "formula": "P = W/t = F·v",
+      "description": "Rate of doing work",
+      "variables": {
+        "W": "work (J)",
+        "t": "time (s)",
+        "F": "force (N)",
+        "v": "velocity (m/s)"
+      }
+    },
+    "ohms_law": {
+      "name": "Ohm's Law",
+      "formula": "V = IR",
+      "description": "Relationship between voltage, current, and resistance",
+      "variables": {
+        "V": "voltage (V)",
+        "I": "current (A)",
+        "R": "resistance (Ω)"
+      }
+    },
+    "wave_equation": {
+      "name": "Wave Speed",
+      "formula": "v = fλ",
+      "description": "Relationship between wave speed, frequency, and wavelength",
+      "variables": {
+        "v": "wave speed (m/s)",
+        "f": "frequency (Hz)",
+        "λ": "wavelength (m)"
+      }
+    }
+  },
+  "number_theory": {
+    "prime_counting": {
+      "name": "Prime Number Theorem",
+      "formula": "π(n) ≈ n/ln(n)",
+      "description": "Approximate number of primes less than n",
+      "variables": {
+        "n": "upper bound",
+        "π(n)": "number of primes ≤ n"
+      }
+    },
+    "euler_totient": {
+      "name": "Euler's Totient Function",
+      "formula": "φ(n) = n * ∏(1 - 1/p) for all prime p dividing n",
+      "description": "Count of integers coprime to n",
+      "variables": {
+        "n": "positive integer",
+        "p": "prime divisors of n"
+      }
+    },
+    "sum_of_divisors": {
+      "name": "Sum of Divisors",
+      "formula": "σ(n) = ∏((p^(k+1) - 1)/(p - 1)) for n = ∏p^k",
+      "description": "Sum of all divisors of n",
+      "variables": {
+        "n": "positive integer",
+        "p": "prime factors",
+        "k": "exponents"
+      }
+    }
+  },
+  "complex_numbers": {
+    "euler_formula": {
+      "name": "Euler's Formula",
+      "formula": "e^(iθ) = cos(θ) + i*sin(θ)",
+      "description": "Relationship between exponential and trigonometric functions",
+      "variables": {
+        "θ": "angle",
+        "i": "imaginary unit"
+      }
+    },
+    "complex_magnitude": {
+      "name": "Complex Number Magnitude",
+      "formula": "|z| = sqrt(a² + b²) for z = a + bi",
+      "description": "Absolute value of complex number",
+      "variables": {
+        "a": "real part",
+        "b": "imaginary part"
+      }
+    },
+    "de_moivre": {
+      "name": "De Moivre's Theorem",
+      "formula": "(cos(θ) + i*sin(θ))ⁿ = cos(nθ) + i*sin(nθ)",
+      "description": "Powers of complex numbers in polar form",
+      "variables": {
+        "θ": "angle",
+        "n": "power"
+      }
+    }
+  }
+}
