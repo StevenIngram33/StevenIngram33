@@ -1,8 +1,7 @@
 # Math Agent Requirements
-# No external dependencies required - uses Python standard library only
 # Python 3.7+ recommended
 
 # Optional: For enhanced mathematical capabilities
-# sympy>=1.12  # Symbolic mathematics
-# numpy>=1.24.0  # Numerical computing
-# scipy>=1.10.0  # Scientific computing
+sympy>=1.12       # Symbolic mathematics
+numpy>=1.24.0     # Numerical computing
+scipy>=1.10.0     # Scientific computing
